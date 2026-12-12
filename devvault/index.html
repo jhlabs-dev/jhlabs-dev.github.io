@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DevVault — 개발 프로젝트 스마트 백업 / Smart Backup for Dev Projects</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="brand" href="../">JH Labs</a><nav><a href="./" aria-current="page">DevVault</a><a href="privacy.html">Privacy</a></nav></header>
+<main>
+<h1>DevVault<br><small>개발 프로젝트 스마트 백업 · Smart Backup for Dev Projects</small></h1>
+<p class="lead">작업 폴더를 고르면 프로젝트를 자동으로 찾아, 다시 만들 수 있는 빌드 산출물은 빼고 바뀐 파일만 외장 드라이브에 복사합니다.</p>
+<a class="btn" href="https://apps.microsoft.com/detail/9PJD0X7Z77M7">Microsoft Store</a>
+
+<h2 id="features">주요 기능 / Features</h2>
+<ul>
+<li>여러 드라이브에 흩어진 프로젝트를 한 번에 백업, 바뀐 파일만 복사 / Back up projects from several drives, copying only changed files</li>
+<li>node_modules·target·bin/obj·.venv 등 빌드 산출물 자동 제외, 100 MB 넘는 파일 제외 / Skips build output and files over 100 MB</li>
+<li>덮어쓰거나 지운 파일은 날짜별 이전 버전으로 보관, 복원 탭에서 되살리기 / Keeps earlier versions by date; restore from the Restore tab</li>
+<li>원본과 백업 내용 검증(해시 비교) / Verify backups against originals by hash</li>
+<li>외장 드라이브를 꽂으면 자동 백업(트레이 도우미) / Automatic backup when the drive is connected</li>
+<li>오래된 빌드 폴더 정리, 개발 캐시 비우기·다른 드라이브로 옮기기 / Clean old build folders, empty or move developer caches</li>
+</ul>
+
+<h2 id="support">지원 / Support</h2>
+<div class="card">
+<h3>문의·오류 보고·기능 제안 / Contact, bug reports, ideas</h3>
+<p>앱의 ⚙ 메뉴에서 <strong>오류 보고</strong> 또는 <strong>기능 제안</strong>을 누르면 버전 정보가 채워진 메일이 열립니다. 직접 보내도 됩니다.<br>
+Use <strong>Report a problem</strong> or <strong>Suggest a feature</strong> in the app's ⚙ menu (it fills in version details), or write to us directly.</p>
+<a class="btn" href="mailto:devvault.support@gmail.com?subject=DevVault">devvault.support@gmail.com</a>
+</div>
+<div class="card">
+<h3>자주 묻는 질문 / FAQ</h3>
+<p><strong>설정은 어디에 저장되나요? / Where are settings stored?</strong><br>
+<code>%APPDATA%\smartbackup</code> 폴더, 백업 기록과 이전 버전은 백업 위치의 <code>.smartbackup</code> 폴더입니다. / In <code>%APPDATA%\smartbackup</code>; history and earlier versions live in <code>.smartbackup</code> inside the backup location.</p>
+<p><strong>인터넷으로 데이터를 보내나요? / Does it send data online?</strong><br>
+아니요. 자세한 내용은 <a href="privacy.html">개인정보 처리방침</a>을 보세요. / No — see the <a href="privacy.html">privacy policy</a>.</p>
+<p><strong>업데이트는? / Updates?</strong><br>
+Microsoft Store가 자동으로 업데이트합니다. / The Microsoft Store updates the app automatically.</p>
+</div>
+</main>
+<footer>© 2026 JH Labs · <a href="privacy.html">개인정보 처리방침 / Privacy</a> · <a href="mailto:devvault.support@gmail.com">devvault.support@gmail.com</a></footer>
+</body>
+</html>
