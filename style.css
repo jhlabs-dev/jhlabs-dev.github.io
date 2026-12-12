@@ -1,0 +1,25 @@
+:root { --fg: #1c2330; --muted: #5b6575; --line: #e3e7ee; --accent: #2563eb; --bg: #ffffff; --soft: #f5f7fb; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg: #e6e9ef; --muted: #9aa3b2; --line: #2a3140; --accent: #6ea0ff; --bg: #121620; --soft: #1a1f2b; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.65 "Segoe UI", "Malgun Gothic", system-ui, sans-serif; color: var(--fg); background: var(--bg); }
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; align-items: center; justify-content: space-between; padding-top: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+header nav a { margin-left: 18px; }
+.brand { font-weight: 700; color: var(--fg); }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 30px; line-height: 1.25; margin: 36px 0 8px; }
+h1 small { font-size: 18px; color: var(--muted); font-weight: 500; }
+h2 { font-size: 22px; margin: 36px 0 8px; }
+h3 { font-size: 17px; margin: 24px 0 4px; }
+.meta, .lead { color: var(--muted); }
+.lead { font-size: 18px; }
+code { background: var(--soft); padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0; }
+.card { border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin: 16px 0; background: var(--soft); }
+.card h3 { margin-top: 0; }
+.btn { display: inline-block; padding: 9px 16px; border-radius: 8px; background: var(--accent); color: #fff; font-weight: 600; margin: 6px 8px 0 0; }
+.btn:hover { text-decoration: none; opacity: .92; }
+footer { color: var(--muted); font-size: 14px; padding-top: 24px; padding-bottom: 40px; border-top: 1px solid var(--line); margin-top: 48px; }
